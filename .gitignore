@@ -1,0 +1,38 @@
+# ====================================================================
+# VOYARA ROOT .gitignore
+# Prevents dependencies, compiled binaries, and local secrets from
+# ever being committed to GitHub.
+# ====================================================================
+
+# Node / Frontend dependencies & build output
+node_modules/
+dist/
+dist-ssr/
+*.local
+.env
+.env.*
+!.env.example
+
+# Java / Maven / Spring Boot build output
+backend/target/
+target/
+*.jar
+*.war
+*.class
+
+# Local Spring Boot secret overrides (never commit!)
+**/application-local.properties
+**/application-local.yml
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE & OS files
+.vscode/*
+!.vscode/extensions.json
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

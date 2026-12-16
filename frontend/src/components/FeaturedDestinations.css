@@ -1,0 +1,131 @@
+/* ========================================================
+   FEATURED SECTION & LAYOUT (ARCHITECTURAL ALABASTER)
+   ======================================================== */
+.featured-section {
+  padding: 100px 24px;
+  background-color: #f8fafc;
+  color: #0f172a;
+  border-top: 1px solid #e2e8f0;
+}
+
+.featured-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.section-header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-bottom: 36px;
+  gap: 24px;
+}
+
+.section-eyebrow {
+  font-size: 0.75rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  color: #0b74b0;
+  display: block;
+  margin-bottom: 8px;
+}
+
+.section-title {
+  font-size: 2.4rem;
+  font-weight: 800;
+  color: #0f172a;
+  letter-spacing: -0.02em;
+  margin-bottom: 8px;
+}
+
+.section-desc {
+  font-size: 1rem;
+  color: #64748b;
+  max-width: 540px;
+}
+
+.view-all-btn {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 9999px;
+  padding: 8px 22px;
+  color: #0b74b0;
+  font-weight: 700;
+  font-size: 0.9rem;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+}
+
+.view-all-btn:hover {
+  border-color: #0b74b0;
+  transform: translateX(4px);
+}
+
+/* ========================================================
+   CATEGORY FILTER BAR (CERAMIC PILLS)
+   ======================================================== */
+.category-filter-bar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 36px;
+  overflow-x: auto;
+  padding-bottom: 8px;
+  scrollbar-width: none;
+}
+
+.category-filter-bar::-webkit-scrollbar {
+  display: none;
+}
+
+.filter-pill {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  color: #64748b;
+  font-size: 0.88rem;
+  font-weight: 600;
+  padding: 8px 22px;
+  border-radius: 9999px;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.03);
+}
+
+.filter-pill:hover {
+  border-color: #0b74b0;
+  color: #0b74b0;
+}
+
+.filter-pill.active {
+  background: linear-gradient(135deg, #0b74b0 0%, #0284c7 100%);
+  color: #ffffff;
+  border-color: #0b74b0;
+  box-shadow: 0 4px 14px rgba(11, 116, 176, 0.3);
+}
+
+/* ========================================================
+   RESPONSIVE CSS GRID
+   ======================================================== */
+.destinations-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: 32px;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 56px 0;
+  color: #64748b;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .section-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

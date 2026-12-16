@@ -1,0 +1,334 @@
+/* ========================================================
+   PRESTIGE CINEMATIC HERO
+   ======================================================== */
+.hero-prestige {
+  position: relative;
+  min-height: 92vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 100px 24px 80px;
+  background-color: #070d18; /* Cosmic dark background */
+  
+  /* 💡 High-resolution cinematic mountain/coastal landscape */
+  background-image: url('https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=2400&q=85');
+  background-position: center 30%;
+  background-size: cover;
+  background-repeat: no-repeat;
+  color: #ffffff;
+  overflow: hidden;
+}
+
+/* 💡 CINEMATIC DUAL-LAYER OVERLAY (Ensures pristine contrast) */
+.hero-backdrop-gradient {
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 50% 20%, rgba(2, 132, 199, 0.15) 0%, transparent 60%),
+    linear-gradient(180deg, rgba(7, 13, 24, 0.72) 0%, rgba(7, 13, 24, 0.94) 100%);
+  pointer-events: none;
+}
+
+.hero-prestige-container {
+  position: relative;
+  z-index: 2;
+  max-width: 1140px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+/* ========================================================
+   1. LIVE ENTERPRISE TICKER
+   ======================================================== */
+.prestige-ticker {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 6px 18px;
+  border-radius: 9999px;
+  background: rgba(15, 23, 42, 0.75);
+  border: 1px solid rgba(56, 189, 248, 0.3);
+  backdrop-filter: blur(12px);
+  margin-bottom: 28px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.35);
+}
+
+/* 💡 The pulsing live status dot */
+.live-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: #38bdf8;
+  animation: pulseDot 2s infinite;
+}
+
+@keyframes pulseDot {
+  0% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0.7); }
+  70% { transform: scale(1); box-shadow: 0 0 0 8px rgba(56, 189, 248, 0); }
+  100% { transform: scale(0.95); box-shadow: 0 0 0 0 rgba(56, 189, 248, 0); }
+}
+
+.ticker-text {
+  font-size: 0.76rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  color: #e0f2fe;
+}
+
+/* ========================================================
+   2. GRAND EDITORIAL HEADLINE
+   ======================================================== */
+.prestige-title {
+  font-size: 3.8rem;
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+  margin-bottom: 22px;
+  max-width: 980px;
+  color: #ffffff;
+}
+
+.title-gradient {
+  background: linear-gradient(135deg, #38bdf8 0%, #818cf8 50%, #f472b6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.prestige-subtitle {
+  font-size: 1.15rem;
+  line-height: 1.7;
+  color: #cbd5e1;
+  max-width: 720px;
+  margin-bottom: 48px;
+  font-weight: 400;
+}
+
+/* ========================================================
+   3. LUXURY SEARCH CONSOLE
+   ======================================================== */
+.prestige-search-console {
+  width: 100%;
+  max-width: 960px;
+  background: rgba(15, 23, 42, 0.85);
+  border: 1px solid rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(20px);
+  border-radius: 18px;
+  padding: 10px 12px 10px 24px;
+  display: flex;
+  align-items: center;
+  box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.6);
+  margin-bottom: 56px;
+  transition: all 0.3s ease;
+}
+
+.prestige-search-console:focus-within {
+  border-color: rgba(56, 189, 248, 0.5);
+  box-shadow: 0 30px 60px -12px rgba(2, 132, 199, 0.35);
+  transform: translateY(-2px);
+}
+
+.console-field {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  text-align: left;
+  padding: 8px 12px;
+}
+
+.console-icon {
+  font-size: 1.3rem;
+  opacity: 0.9;
+}
+
+.console-input-wrap {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.console-input-wrap label {
+  font-size: 0.68rem;
+  font-weight: 800;
+  letter-spacing: 0.1em;
+  color: #94a3b8;
+  margin-bottom: 4px;
+}
+
+.console-input-wrap input {
+  border: none;
+  outline: none;
+  background: transparent;
+  font-size: 0.95rem;
+  color: #ffffff;
+  font-weight: 500;
+  width: 100%;
+}
+
+.console-input-wrap input::placeholder {
+  color: #64748b;
+}
+
+.console-clear-btn {
+  background: transparent;
+  border: none;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.console-divider {
+  width: 1px;
+  height: 38px;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.console-submit-btn {
+  background: linear-gradient(135deg, #0284c7 0%, #0369a1 100%);
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 12px;
+  padding: 16px 28px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  white-space: nowrap;
+  transition: all 0.2s ease;
+  box-shadow: 0 4px 15px rgba(2, 132, 199, 0.4);
+}
+
+.console-submit-btn:hover {
+  background: linear-gradient(135deg, #0369a1 0%, #075985 100%);
+  transform: translateY(-1px);
+  box-shadow: 0 8px 25px rgba(2, 132, 199, 0.6);
+}
+
+.console-submit-btn:hover .btn-arrow {
+  transform: translateX(4px);
+}
+
+.btn-arrow {
+  transition: transform 0.2s ease;
+}
+
+/* ========================================================
+   4. THE ADANI-STYLE 4-COLUMN METRICS BAR
+   ======================================================== */
+.prestige-metrics-bar {
+  width: 100%;
+  max-width: 1040px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 16px;
+  padding: 24px 0;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+}
+
+.metric-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 24px;
+  border-right: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.metric-box:last-child {
+  border-right: none; /* No divider on the last column */
+}
+
+.metric-value {
+  font-size: 2.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #ffffff;
+  line-height: 1.1;
+  margin-bottom: 6px;
+  /* Subtle highlight gradient */
+  background: linear-gradient(180deg, #ffffff 40%, #cbd5e1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.metric-label {
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #38bdf8; /* Azure highlight */
+  margin-bottom: 4px;
+}
+
+.metric-sub {
+  font-size: 0.78rem;
+  color: #94a3b8;
+}
+
+/* ========================================================
+   RESPONSIVE DESIGN (TABLET & MOBILE)
+   ======================================================== */
+@media (max-width: 900px) {
+  .prestige-title {
+    font-size: 2.6rem;
+  }
+
+  .prestige-search-console {
+    flex-direction: column;
+    padding: 18px;
+    gap: 14px;
+    border-radius: 16px;
+  }
+
+  .console-divider {
+    display: none;
+  }
+
+  .console-field {
+    width: 100%;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 10px;
+  }
+
+  .console-submit-btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .prestige-metrics-bar {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 24px 0;
+  }
+
+  .metric-box:nth-child(2) {
+    border-right: none;
+  }
+}
+
+@media (max-width: 540px) {
+  .prestige-title {
+    font-size: 2.1rem;
+  }
+
+  .prestige-metrics-bar {
+    grid-template-columns: 1fr;
+    gap: 20px 0;
+  }
+
+  .metric-box {
+    border-right: none;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    padding-bottom: 16px;
+  }
+
+  .metric-box:last-child {
+    border-bottom: none;
+  }
+}
